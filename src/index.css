@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@keyframes pulse-strip {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-pulse-strip {
+  animation: pulse-strip 1.5s ease-in-out infinite;
+}
+
+@keyframes flash-confirm {
+  0% { border-color: transparent; }
+  30% { border-color: #22c55e; }
+  100% { border-color: transparent; }
+}
+
+.flash-confirm {
+  animation: flash-confirm 0.5s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out both;
+}
+
+/* Smooth bar transitions for sensor meters */
+.sensor-bar {
+  transition: width 0.3s ease-out, background-color 0.3s ease-out;
+}
